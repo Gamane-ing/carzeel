@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre CARZEEL | Matériel Informatique & Accessoires</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="produits-images/armelo.png" alt="Logo CARZEEL" style="height: 45px; width: auto; object-fit: contain; border-radius: 8px;">
+                <span style="font-size: 1.25rem;">CARZEEL</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="products.html">Produits</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="about.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" aria-label="Rechercher">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <a href="cart.html" class="icon-btn cart-btn" aria-label="Panier">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <a href="login.html" class="btn btn-outline">Se connecter</a>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="close-menu-btn"><i class="fa-solid fa-xmark"></i></button>
+        <nav class="mobile-nav-links">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="products.html">Produits</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="about.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="btn btn-primary mt-4">Se connecter</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">Nouveau : Arrivage Ordinateurs 🚀</span>
+                <h1 class="hero-title">L'Excellence <br><span class="text-gradient">Informatique</span> à votre portée.
+                </h1>
+                <p class="hero-description">
+                    Découvrez une large sélection d'ordinateurs, d'accessoires Oraimo et d'équipements technologiques
+                    haut de gamme chez le Centre CARZEEL.
+                </p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary btn-lg">
+                        Découvrir le catalogue <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#popular" class="btn btn-secondary btn-lg">
+                        Voir les promotions
+                    </a>
+                </div>
+                <!-- Trust indicators -->
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <i class="fa-solid fa-check-circle text-primary"></i>
+                        <span>Produits Garantis</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fa-solid fa-truck-fast text-primary"></i>
+                        <span>Livraison Rapide</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fa-solid fa-headset text-primary"></i>
+                        <span>Support Client</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-container">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1472&q=80"
+                        alt="Matériel Informatique" class="hero-image floating">
+
+                    <!-- Floating abstract cards for design -->
+                    <div class="floating-card card-1">
+                        <div class="card-icon"><i class="fa-solid fa-box-open"></i></div>
+                        <div>
+                            <h4>Livraison</h4>
+                            <p>En 24/48h</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-icon"><i class="fa-solid fa-star"></i></div>
+                        <div>
+                            <h4>Qualité</h4>
+                            <p>Premium</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Parcourir par <span>Catégories</span></h2>
+                <p class="section-subtitle">Trouvez exactement ce qu'il vous faut parmi nos sélections de produits.</p>
+            </div>
+
+            <div class="category-grid">
+                <a href="products.html?category=ordinateurs" class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-laptop"></i></div>
+                    <h3>Ordinateurs</h3>
+                    <span class="category-link">Découvrir <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a href="products.html?category=casques" class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-headphones"></i></div>
+                    <h3>Casques Audio</h3>
+                    <span class="category-link">Découvrir <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a href="products.html?category=souris" class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-computer-mouse"></i></div>
+                    <h3>Souris & Claviers</h3>
+                    <span class="category-link">Découvrir <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a href="products.html?category=accessoires" class="category-card">
+                    <div class="category-icon"><i class="fa-solid fa-plug"></i></div>
+                    <h3>Chargeurs & Câbles</h3>
+                    <span class="category-link">Découvrir <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+                <a href="products.html?category=oraimo" class="category-card">
+                    <div class="category-icon"><i class="fa-brands fa-bluetooth-b"></i></div>
+                    <h3>Oraimo</h3>
+                    <span class="category-link">Découvrir <i class="fa-solid fa-chevron-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Products Section -->
+    <section id="popular" class="products bg-light">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Produits <span>Populaires</span></h2>
+                    <p class="section-subtitle">Les articles les plus demandés en ce moment chez CARZEEL.</p>
+                </div>
+                <a href="products.html" class="btn btn-outline">Voir tout <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <span class="product-badge badge-hot">Populaire</span>
+                        <img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                            alt="MacBook Pro" class="product-image">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Ordinateurs portables</span>
+                        <h3 class="product-title"><a href="product-detail.html">MacBook Pro 14" M2</a></h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="current-price">1 500 000 FCFA</span>
+                            </div>
+                            <button class="add-to-cart-btn" aria-label="Ajouter au panier"><i
+                                    class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <span class="product-badge badge-new">Nouveau</span>
+                        <img src="https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                            alt="Casque Sony" class="product-image">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Casques audio</span>
+                        <h3 class="product-title"><a href="product-detail.html">Casque Sony WH-1000XM5</a></h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="current-price">15 000 FCFA</span>
+                            </div>
+                            <button class="add-to-cart-btn" aria-label="Ajouter au panier"><i
+                                    class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?ixlib=rb-4.0.3&auto=format&fit=crop&w=1467&q=80"
+                            alt="Souris sans fil" class="product-image">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Souris sans fil</span>
+                        <h3 class="product-title"><a href="product-detail.html">Logitech MX Master 3S</a></h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="current-price">85 000 FCFA</span>
+                            </div>
+                            <button class="add-to-cart-btn" aria-label="Ajouter au panier"><i
+                                    class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <span class="product-badge badge-sale">-15%</span>
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&auto=format&fit=crop&w=1284&q=80"
+                            alt="Ecouteurs Oraimo" class="product-image">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessoires Oraimo</span>
+                        <h3 class="product-title"><a href="product-detail.html">Écouteurs Oraimo FreePods 4</a></h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="current-price">25 000 FCFA</span>
+                                <span class="old-price">30 000 FCFA</span>
+                            </div>
+                            <button class="add-to-cart-btn" aria-label="Ajouter au panier"><i
+                                    class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-text">
+                    <span class="promo-tag">Offre Spéciale</span>
+                    <h2>Pack Étudiant : PC + Sac + Souris</h2>
+                    <p>Profitez de notre offre exclusive sur les packs complets. Gagnez en productivité tout en
+                        économisant.</p>
+                    <div class="countdown" id="countdown">
+                        <div class="time-box">
+                            <span class="time-val" id="days">05</span>
+                            <span class="time-label">Jours</span>
+                        </div>
+                        <div class="time-box">
+                            <span class="time-val" id="hours">12</span>
+                            <span class="time-label">Heures</span>
+                        </div>
+                        <div class="time-box">
+                            <span class="time-val" id="minutes">45</span>
+                            <span class="time-label">Minutes</span>
+                        </div>
+                        <div class="time-box">
+                            <span class="time-val" id="seconds">30</span>
+                            <span class="time-label">Secondes</span>
+                        </div>
+                    </div>
+                    <a href="promotions.html" class="btn btn-primary mt-4">Profiter de l'offre</a>
+                </div>
+                <div class="promo-image">
+                    <img src="https://images.unsplash.com/photo-1531297172868-9f1c1bedcbf1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                        alt="Promotion">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Payment Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Paiement Sécurisé</h3>
+                    <p>Airtel Money, Mobile Money ou paiement à la livraison. Vos transactions sont 100% sécurisées.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                    <h3>Retours Faciles</h3>
+                    <p>Politique de retour de 7 jours si le produit présente un défaut de fabrication.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>Support Client</h3>
+                    <p>Notre équipe est là pour vous aider au 61154545 / 91154545 de lundi à samedi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-store"></i></div>
+                    <h3>Retrait en Boutique</h3>
+                    <p>Commandez en ligne et venez récupérer vos achats directement au Centre CARZEEL.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="logo text-white" style="display: flex; align-items: center; gap: 10px;">
+                        <img src="produits-images/armelo.png" alt="Logo CARZEEL" style="height: 45px; width: auto; object-fit: contain; border-radius: 8px; background: white; padding: 2px;">
+                        <span style="font-size: 1.25rem;">CARZEEL</span>
+                    </a>
+                    <p class="footer-desc mt-3">
+                        Le Centre CARZEEL est votre boutique spécialisée dans la vente de matériel informatique et
+                        d'accessoires technologiques de haute qualité.
+                    </p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="products.html">Tous les Produits</a></li>
+                        <li><a href="promotions.html">Promotions</a></li>
+                        <li><a href="about.html">À Propos du Centre</a></li>
+                        <li><a href="contact.html">Nous Contacter</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Catégories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Ordinateurs Portables</a></li>
+                        <li><a href="#">Casques & Écouteurs</a></li>
+                        <li><a href="#">Souris & Claviers</a></li>
+                        <li><a href="#">Accessoires Oraimo</a></li>
+                        <li><a href="#">Sacs & Protections</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> <span>Quartier Libreville, Gabon</span></li>
+                        <li><i class="fa-solid fa-phone"></i> <span>61 15 45 45 / 91 15 45 45</span></li>
+                        <li><i class="fa-solid fa-envelope"></i> <span>contact@carzeel.com</span></li>
+                    </ul>
+                    <div class="payment-methods mt-4">
+                        <h4 class="footer-title" style="font-size: 14px; margin-bottom: 10px;">Paiements Acceptés</h4>
+                        <div class="payment-icons">
+                            <span class="payment-chip">Mobile Money</span>
+                            <span class="payment-chip">Airtel Money</span>
+                            <span class="payment-chip">Cash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Centre CARZEEL. Tous droits réservés.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Conditions générales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
