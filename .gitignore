@@ -1,0 +1,76 @@
+# Fichiers et dossiers à ignorer pour Git
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Fichiers de configuration sensibles
+config.local.php
+.env
+.env.local
+.env.production
+
+# Dossier de cache
+cache/
+tmp/
+temp/
+
+# Fichiers de backup
+*.bak
+*.backup
+
+# Uploads (si applicable)
+uploads/
+files/
+
+# Node modules (si utilisé)
+node_modules/
+
+# Composer (si utilisé)
+vendor/
+
+# Fichiers de build
+dist/
+build/
+
+# Base de données locale
+*.sqlite
+*.db
+
+# Fichiers de session
+sessions/
+
+# XAMPP spécifique
+xampp/
+
+# Fichiers avec noms trop longs
+produits-images/%D7%9E*
+produits-images/Amazon.com__*
+produits-images/Lenovo_IdeaPad_3_2023*
+produits-images/ASUS_Ultra_Ryzen3*
+produits-images/【ロジクール】*
+produits-images/Temu｜*
+produits-images/Agro_Expert_Group*
+produits-images/Autovictoria_Aluminum*
+produits-images/Amazon.com__Redragon*
+produits-images/Amazon.com__Upgrow*
+produits-images/Legrand_*
+produits-images/Canon_i-SENSYS*
+produits-images/Asustor_Lockerstor*
+produits-images/Refroidisseur_PC*
+produits-images/Laminator_*
+produits-images/Windows_10_All*
+produits-images/ad_eBay_*
